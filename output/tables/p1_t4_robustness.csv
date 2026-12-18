@@ -1,0 +1,5 @@
+,"R²_OS, random folds (main)","R²_OS, time-ordered folds","Mean λ, time-ordered","CER gain, time-ordered (% a year)","R²_OS, Index-based target"
+OLS,-17.33,-17.33,,3.86,-17.3
+Ridge,-12.33,-1.19,1448915.47,2.76,-12.35
+LASSO,-15.18,-0.67,0.4,-0.75,-15.09
+Elastic-Net,-14.69,-0.62,0.71,-0.57,-14.77

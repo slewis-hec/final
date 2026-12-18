@@ -1,0 +1,6 @@
+,Estimate,Robust SE,t-stat,p-value
+Normal: Const,0.0469,0.0056,8.3942,0.0
+Normal: r[1],0.0622,0.0073,8.4821,0.0
+Normal: omega,0.0116,0.002,5.9014,0.0
+Normal: alpha[1],0.1009,0.0097,10.3488,0.0
+Normal: beta[1],0.8943,0.0093,96.0724,0.0
